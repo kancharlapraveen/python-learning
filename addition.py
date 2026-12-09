@@ -5,3 +5,4 @@ result = a + b
 print("First Number:", a)
 print("Second Number:",b)
 print("addition:",result)
+print("multiplication:",a*b)
